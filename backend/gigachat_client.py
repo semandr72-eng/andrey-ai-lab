@@ -1,12 +1,12 @@
 """Клиент GigaChat для чат-ассистента (генерация ответов).
 
-Авторизация — через переменные окружения (см. .env.example):
-- GIGACHAT_CREDENTIALS — Authorization key (base64) из личного кабинета developers.sber.ru, либо
-- GIGACHAT_CLIENT_ID + GIGACHAT_CLIENT_SECRET — пара, из которой ключ собирается сам.
+Авторизация - через переменные окружения (см. .env.example):
+- GIGACHAT_CREDENTIALS - Authorization key (base64) из личного кабинета developers.sber.ru, либо
+- GIGACHAT_CLIENT_ID + GIGACHAT_CLIENT_SECRET - пара, из которой ключ собирается сам.
 Опционально: GIGACHAT_SCOPE (по умолчанию GIGACHAT_API_PERS),
 GIGACHAT_MODEL (по умолчанию GigaChat-2).
 
-Эмбеддинги не отсюда: поиск по индексу — локальная модель fastembed
+Эмбеддинги не отсюда: поиск по индексу - локальная модель fastembed
 (см. backend/embeddings.py), данные не покидают сервер.
 """
 import base64

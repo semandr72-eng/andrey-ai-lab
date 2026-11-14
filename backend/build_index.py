@@ -24,8 +24,8 @@ META_PATH = os.path.join(DATA_DIR, "faqs_metadata.npy")
 def load_txt_documents(directory: str):
     """
     Загружает все .txt-файлы из папки и приводит их к формату FAQ.
-    question — заголовок (первая непустая строка или имя файла),
-    answer — остальной текст файла.
+    question - заголовок (первая непустая строка или имя файла),
+    answer - остальной текст файла.
     """
     docs = []
     if not os.path.isdir(directory):

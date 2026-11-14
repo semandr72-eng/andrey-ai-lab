@@ -1,6 +1,6 @@
 """Локальные эмбеддинги через fastembed (ONNX, данные не покидают сервер).
 
-Модель paraphrase-multilingual-MiniLM-L12-v2 — мультиязычная, хорошо
+Модель paraphrase-multilingual-MiniLM-L12-v2 - мультиязычная, хорошо
 работает с русским текстом. Если понадобится выше качество, можно заменить
 на paraphrase-multilingual-mpnet-base-v2 (точнее, но ~420 МБ).
 """

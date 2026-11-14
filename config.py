@@ -31,7 +31,7 @@ class Config:
         'https://t.me/a7onoff72'
     )
 
-    # Администратор. Пароль — только через переменные окружения (.env на сервере,
+    # Администратор. Пароль - только через переменные окружения (.env на сервере,
     # не коммитьте его в git).
     ADMIN_USERNAME = os.environ.get('ADMIN_USERNAME', 'admin')
     ADMIN_PASSWORD = os.environ.get('ADMIN_PASSWORD')
