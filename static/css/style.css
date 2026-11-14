@@ -529,6 +529,13 @@ h1, h2, h3 {
     transform: translateY(-4px) rotate(-45deg);
 }
 
+.header-cta {
+    height: 40px;
+    padding: 0 20px;
+    font-size: 14px;
+    white-space: nowrap;
+}
+
 /* --------------------------------------------------------------------------
    Уведомления
    -------------------------------------------------------------------------- */
@@ -1018,6 +1025,34 @@ h1, h2, h3 {
     line-height: 1.5;
     color: var(--color-text);
     margin-bottom: 40px;
+}
+
+.case-page__metrics {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin-bottom: 40px;
+}
+
+.case-page__metric {
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-card);
+    padding: 20px 24px;
+}
+
+.case-page__metric-value {
+    font-family: var(--font-mono);
+    font-size: 24px;
+    font-weight: 500;
+    color: var(--color-text);
+    margin-bottom: 6px;
+}
+
+.case-page__metric-label {
+    font-size: 14px;
+    color: var(--color-text-secondary);
+    line-height: 1.45;
 }
 
 .case-page__subtitle {
@@ -1551,6 +1586,19 @@ h1, h2, h3 {
 }
 
 @media (max-width: 768px) {
+    .logo__text {
+        display: none;
+    }
+
+    .header-cta {
+        padding: 0 14px;
+        font-size: 13px;
+    }
+
+    .case-page__metrics {
+        grid-template-columns: 1fr;
+    }
+
     .main-nav {
         display: none;
         position: absolute;

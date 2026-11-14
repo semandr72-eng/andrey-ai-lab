@@ -201,7 +201,7 @@ CASES = [
     {
         'slug': 'ai-hr-assistant',
         'title': 'ИИ-ассистент для HR',
-        'short': 'Отвечает сотрудникам по корпоративной базе знаний, кэширует ответы и оценивает качество RAG-пайплайна.',
+        'short': 'Отвечает сотрудникам по корпоративной базе знаний вместо HR-менеджера: мгновенные ответы на вопросы о льготах, отпусках и регламентах.',
         'tags': ['HR', 'RAG', 'FastAPI', 'ChromaDB', 'OpenAI', 'GigaChat'],
         'github': 'https://github.com/semandr72-eng/ai-hr--company-assistant',
         'image': 'case-hr.svg',
@@ -256,10 +256,15 @@ CASES = [
     {
         'slug': 'rag-assistant-logging',
         'title': 'RAG-ассистент с логированием и метриками',
-        'short': 'Отвечает по базе знаний, кэширует ответы и фиксирует каждое обращение в SQLite: кто, когда, что спросил и сколько ждал ответа.',
+        'short': 'Отвечает клиентам по базе знаний и ведёт журнал обращений: кто, когда и что спросил, сколько ждал ответа. Видно, о чём спрашивают клиенты.',
         'tags': ['RAG', 'Logging', 'SQLite', 'ChromaDB', 'Telegram', 'VPS'],
         'github': 'https://github.com/semandr72-eng/rag-assistant-logging',
         'image': 'case-logging.svg',
+        'metrics': [
+            {'value': '~3,5 сек', 'label': 'среднее время ответа'},
+            {'value': '≈⅓', 'label': 'обращений обслуживается кэшем мгновенно'},
+            {'value': '24/7', 'label': 'работа на VPS без остановок'},
+        ],
         'details': (
             'Telegram-бот на базе RAG (ChromaDB + OpenAI), развёрнутый на VPS в Нидерландах и работающий 24/7. '
             'Ключевая особенность — полный цикл логирования: каждый запрос пишется в SQLite '
@@ -274,7 +279,7 @@ CASES = [
     {
         'slug': 'ai-curator-platform',
         'title': 'ИИ-куратор образовательной платформы',
-        'short': 'RAG-ассистент для онлайн-курса: отвечает на учебные и организационные вопросы, подстраивает ответ под уровень студента и подсказывает дедлайны из LMS.',
+        'short': 'ИИ-ассистент для онлайн-курса: отвечает студентам на учебные и организационные вопросы между вебинарами, подстраивает ответ под уровень и подсказывает дедлайны.',
         'tags': ['EdTech', 'RAG', 'Streamlit', 'ChromaDB', 'DeepSeek', 'OpenAI'],
         'github': 'https://github.com/semandr72-eng/Ai-curator',
         'image': 'case-curator.svg',
@@ -289,7 +294,7 @@ CASES = [
     {
         'slug': 'faq-assistant-portfolio',
         'title': 'ИИ-ассистент для сайта-портфолио',
-        'short': 'Чат-виджет с RAG на FAISS: отвечает посетителям на вопросы об услугах, кейсах и ценах строго по базе знаний — прямо на сайте и в Telegram-боте.',
+        'short': 'Чат-виджет на сайте и в Telegram: отвечает посетителям на вопросы об услугах, кейсах и ценах строго по базе знаний, не выдумывая.',
         'tags': ['RAG', 'FastAPI', 'FAISS', 'OpenAI', 'Telegram', 'Widget'],
         'github': 'https://github.com/semandr72-eng/faq-assistant',
         'image': 'case-faq.svg',
@@ -304,7 +309,7 @@ CASES = [
     {
         'slug': 'hr-knowledge-assistant',
         'title': 'HR-ассистент в Telegram для кандидатов',
-        'short': 'Отвечает кандидатам на вопросы о работе строго по базе знаний компании: со ссылкой на источник, честным fallback и журналом диалогов. Long polling, запуск одной командой docker compose.',
+        'short': 'Отвечает кандидатам на вопросы о работе строго по базе знаний компании — со ссылкой на источник и честным «не знаю». Работает в привычном для кандидатов Telegram 24/7.',
         'tags': ['HR', 'RAG', 'n8n', 'Qdrant', 'Ollama', 'GigaChat', 'Docker'],
         'github': 'https://github.com/semandr72-eng/hr-knowledge-assistant',
         'image': 'case-hr-assistant.svg',
@@ -327,6 +332,11 @@ CASES = [
         'tags': ['Telegram', 'GigaChat', 'aiogram', 'SQLite', '152-ФЗ', 'Docker'],
         'github': 'https://github.com/semandr72-eng/uk-bot',
         'image': 'case-uk-bot.svg',
+        'metrics': [
+            {'value': '4–6', 'label': 'сообщений на заявку вместо формы'},
+            {'value': '24/7', 'label': 'приём заявок, ночью и в выходные'},
+            {'value': '90 дней', 'label': 'автоудаление персональных данных'},
+        ],
         'details': (
             'Telegram-бот для управляющей компании загородного посёлка: ведёт с жителем диалог на естественном языке '
             'и собирает заявку на ремонт за 4–6 сообщений, без лишних вопросов и заполнения форм. '
@@ -349,6 +359,11 @@ CASES = [
         'github': None,
         'image': 'case-invest-portfolio.jpg',
         'article': 'https://blog.semenov-ai.ru/articles/ai-assistent-dlya-chastnogo-investora/index.html',
+        'metrics': [
+            {'value': 'K1–K3', 'label': 'контрольные суммы, сверка с отчётом до копейки'},
+            {'value': '0', 'label': 'дублей при повторном импорте отчётов'},
+            {'value': '2', 'label': 'счёта — брокерский и ИИС — в одном дашборде'},
+        ],
         'details': (
             'Локальный сервис учёта инвестиций, собранный под себя вокруг отчётов ВТБ. Парсер (pdfplumber) разбирает '
             'PDF любых периодов и обоих счетов — брокерского и ИИС: сделки, купоны, дивиденды, комиссии, налоги; '
@@ -372,6 +387,11 @@ CASES = [
         'github': None,
         'image': 'case-strategic-thinking.jpg',
         'article': 'https://blog.semenov-ai.ru/articles/ai-kotoryi-pomnit-moi-tseli/index.html',
+        'metrics': [
+            {'value': '15', 'label': 'задокументированных архитектурных решений (ADR)'},
+            {'value': '22', 'label': 'таблицы предметной области, история изменений'},
+            {'value': '0 байт', 'label': 'в облаке — работает полностью офлайн'},
+        ],
         'details': (
             'Личное приложение для стратегического планирования: направления жизни, горизонты от видения до недели, '
             'инициативы с ожидаемым результатом, регулярные действия с расписаниями, заметки с семантическими связями, '

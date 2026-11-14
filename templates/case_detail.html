@@ -26,6 +26,18 @@
             </div>
             <div class="case-page__content">
                 <p class="case-page__lead">{{ case.short }}</p>
+
+                {% if case.metrics %}
+                <div class="case-page__metrics">
+                    {% for m in case.metrics %}
+                    <div class="case-page__metric">
+                        <div class="case-page__metric-value">{{ m.value }}</div>
+                        <div class="case-page__metric-label">{{ m.label }}</div>
+                    </div>
+                    {% endfor %}
+                </div>
+                {% endif %}
+
                 <div class="case-page__details">
                     <h2 class="case-page__subtitle">О проекте</h2>
                     <p>{{ case.details | safe }}</p>
