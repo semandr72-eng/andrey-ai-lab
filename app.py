@@ -348,6 +348,7 @@ CASES = [
         'tags': ['Finance', 'FastAPI', 'React', 'SQLite', 'MOEX', 'LLM'],
         'github': None,
         'image': 'case-invest-portfolio.jpg',
+        'article': 'https://blog.semenov-ai.ru/articles/ai-assistent-dlya-chastnogo-investora/index.html',
         'details': (
             'Локальный сервис учёта инвестиций, собранный под себя вокруг отчётов ВТБ. Парсер (pdfplumber) разбирает '
             'PDF любых периодов и обоих счетов — брокерского и ИИС: сделки, купоны, дивиденды, комиссии, налоги; '
@@ -370,6 +371,7 @@ CASES = [
         'tags': ['Personal', 'FastAPI', 'SQLite', 'RAG', 'LanceDB', 'Ollama', 'DeepSeek'],
         'github': None,
         'image': 'case-strategic-thinking.jpg',
+        'article': 'https://blog.semenov-ai.ru/articles/ai-kotoryi-pomnit-moi-tseli/index.html',
         'details': (
             'Личное приложение для стратегического планирования: направления жизни, горизонты от видения до недели, '
             'инициативы с ожидаемым результатом, регулярные действия с расписаниями, заметки с семантическими связями, '

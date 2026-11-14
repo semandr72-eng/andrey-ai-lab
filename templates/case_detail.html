@@ -36,6 +36,17 @@
                     <a href="{{ case.github }}" class="btn btn--primary" target="_blank" rel="noopener">
                         Посмотреть на GitHub
                     </a>
+                    {% if case.article %}
+                    <a href="{{ case.article }}" class="btn btn--secondary" target="_blank" rel="noopener">
+                        Читать разбор в блоге
+                    </a>
+                    {% endif %}
+                </div>
+                {% elif case.article %}
+                <div class="case-page__links">
+                    <a href="{{ case.article }}" class="btn btn--primary" target="_blank" rel="noopener">
+                        Читать разбор в блоге
+                    </a>
                 </div>
                 {% else %}
                 <div class="case-page__links">
